@@ -2,32 +2,27 @@
 
 > 8gent Jr: a personalised AI OS and communication companion for neurodivergent children. Free forever. Public, Apache-2.0.
 
+**For:** Neurodivergent children, their parents and therapists.
+
 | | |
 |---|---|
 | Family | **product**: Things a person installs or opens and uses. The surface the mission is judged on. |
-| Status | **active**. Commits through 2026-08-29; 93 open issues; multi-sensory learning wave shipped in PR 227. |
-| Owner | 8GO Solomon (escalation: 8PO, 8DO, 8SO) |
+| Status | **active** |
 | Domains | [8gentjr.com](https://8gentjr.com) |
-| Through-lines | `tl:sovereign` Runs on the person's own machines, owns its memory, depends on no vendor; `tl:self-evolving` Gets better every session; `tl:curb-cut` Designed for the disabled first, which builds the better system for everyone; `tl:adopted` Escapes n=1 |
+| Through-lines | `tl:self-evolving` Gets better every session; `tl:curb-cut` Designed for the disabled first, which builds the better system for everyone; `tl:adopted` Escapes n=1 |
 | ISI series | chapter 7 |
-| Visibility | unknown (intent: public) |
-| Licence | unknown (intent: Apache-2.0) |
-| Default branch | unknown |
-| Last push | unknown |
-| Open issues / PRs | unknown |
-| Canonical checkout | `~/8gentjr` |
 
 ## Why this is its own repository
 
-Child data carries its own legal regime (COPPA, GDPR, the DPIA) and 8GO holds a veto on releases. It must be auditable on its own, with nothing adult-facing in the tree.
+Child data carries its own legal regime (COPPA, GDPR, the DPIA) and 8GO holds a veto on releases, so the checker cannot also own the build. It must be auditable on its own, with nothing adult-facing in the tree.
 
 ## Depends on
 
-- [8gi-governance](https://github.com/8gi-foundation/8gi-governance): code cites the interim DPIA in docs/legal; AGENTS.md ecosystem section is written by governance CI ([wiki](https://github.com/8gi-foundation/8gi-governance/wiki))
+- `8gi-governance` (Foundation, private), docs: code cites the interim DPIA in docs/legal; AGENTS.md ecosystem section is written by governance CI
 
 ## Consumed by
 
-- [8gent](https://github.com/8gi-foundation/8gent): superseded by it for 8gent Jr ([wiki](https://github.com/8gi-foundation/8gent/wiki))
+- `8gent` (Foundation, private), docs: superseded by it for 8gent Jr
 
 ## Roadmap
 
@@ -41,9 +36,22 @@ graph LR
   r_8gentjr["8gentjr"]
   r_8gi_governance["8gi-governance"]
   r_8gent["8gent"]
-  r_8gentjr --> r_8gi_governance
-  r_8gent --> r_8gentjr
+  r_8gentjr -.-> r_8gi_governance
+  r_8gent -.-> r_8gentjr
   style r_8gentjr stroke-width:3px
 ```
 
-Full map: [8GI Org Atlas](https://github.com/8gi-foundation/8gi-governance/blob/main/docs/8GI-ORG-ATLAS.md) and the [ecosystem hub wiki](https://github.com/8gi-foundation/8gi-governance/wiki). Rendered 2026-09-01.
+Solid arrows are runtime, build, deploy, contract, install or template couplings. Dashed arrows are documentation or planned links.
+
+This page is generated from the 8GI Foundation's ecosystem manifest (updated 2026-09-01). Wiki: [8gentjr](https://github.com/8gi-foundation/8gentjr/wiki).
+
+| Live on GitHub | |
+|---|---|
+| Visibility | public |
+| Licence on GitHub | Apache-2.0 |
+| Default branch | main |
+| Last push | 2026-08-29 |
+| Open issues / PRs | 77 / 16 |
+| Open epics | 5 |
+
+_Rendered 2026-09-01._
