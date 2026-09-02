@@ -51,7 +51,7 @@ This page is generated from the 8GI Foundation's ecosystem manifest (updated 202
 | Licence on GitHub | Apache-2.0 |
 | Default branch | main |
 | Last push | 2026-08-29 |
-| Open issues / PRs | 77 / 16 |
-| Open epics | 5 |
+| Open issues / PRs | 78 / 16 |
+| Open epics | 9 |
 
-_Rendered 2026-09-01._
+_Rendered 2026-09-02._
